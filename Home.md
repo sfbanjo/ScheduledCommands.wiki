@@ -1,4 +1,4 @@
-# Welcome to the ScheduledCommands Wiki! ⏰
+# Welcome to the ScheduledCommands Wiki!
 
 **ScheduledCommands** is a lightweight **Paper / Purpur 26.3** plugin (Java 25) that runs console commands using **real-world clock times** and **real-world intervals**, completely independent of Minecraft server ticks or TPS.
 
