@@ -1,4 +1,4 @@
-# Configuration Guide ⚙️
+# Configuration Guide
 
 All settings are stored in `plugins/ScheduledCommands/config.yml`.
 After editing the file, run `/sched reload` to apply changes immediately without restarting the server.
